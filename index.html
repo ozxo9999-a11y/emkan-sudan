@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1A1B3A">
+  <title>إمكان — منصة المصممين السودانيين</title>
+  <meta name="description" content="إمكان: منصة عمل حر موجهة للمصممين السودانيين في 10 مجالات تصميمية. دفع محلي على 3 دفعات 30/40/30 بوساطة بشرية وعمولة إطلاق 10% بدون بيانات وهمية.">
+  <meta property="og:title" content="إمكان — منصة المصممين السودانيين">
+  <meta property="og:description" content="الإمكان حين يصبح واقعاً — خدمات تصميم، دليل مصممين، ومشاريع مفتوحة بتقديم مجاني وعمولة 10%.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231A1B3A'/%3E%3Cpath d='M16 16H74L60 30H30V72L16 86V16Z' fill='%23D4AF37'/%3E%3Cpath d='M22 86L36 72H62V86H22Z' fill='%23D4AF37'/%3E%3Cpath d='M68 38L84 22V66H68V38Z' fill='%236C4CFF'/%3E%3Crect x='68' y='72' width='16' height='14' fill='%236C4CFF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطَّ إلى المحتوى الرئيسي</a>
+
+  <div id="app">
+    <div class="boot-fallback" role="status">
+      <h1>إمكان — منصة المصممين السودانيين</h1>
+      <p>جارٍ تحميل المنصة...</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-box">
+      <h2>إمكان — منصة المصممين السودانيين</h2>
+      <p>هذه المنصة تحتاج إلى تفعيل JavaScript في المتصفح لعرض الخدمات ودليل المصممين والمشاريع وتجهيز مسودات الطلبات.</p>
+    </div>
+  </noscript>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root" aria-live="polite"></div>
+
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
